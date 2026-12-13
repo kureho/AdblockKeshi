@@ -1,11 +1,11 @@
 {
-  "security-rules_sha256": "146104a80d72ff28ca24296f2927b395818417090b427eb9ed1dd72e5eff6c14",
-  "security-rules_bytes": 3235508,
+  "security-rules_sha256": "c174d1771166e182320f62d302c8dd0e1ec474540db56aa0498fab32f4237e6d",
+  "security-rules_bytes": 3229934,
   "merged-rules_sha256": "6ca5ca7f5805d7f7ee6dbb22202f368140767a3b0fe0e02a91df9000fa4ae753",
   "merged-rules_bytes": 19499901,
   "empty-rules_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "empty-rules_bytes": 2,
-  "second-ads-sec_sha256": "dbacb8b7b804d6c5c779b1005ccd8ea208a1297e2de7386c096d1f53fff60a7a",
-  "second-ads-sec_bytes": 18547422,
-  "generated_at": "2026-12-06T07:23:50.089882Z"
+  "second-ads-sec_sha256": "bbea8f8b9b1b26aaf0687a26617e561d2eb58686dfb76cc985aa763c32c66e80",
+  "second-ads-sec_bytes": 18541848,
+  "generated_at": "2026-12-13T13:17:49.943756Z"
 }
