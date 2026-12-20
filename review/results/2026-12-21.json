@@ -1,0 +1,40 @@
+{
+  "reviewed_at": "2026-12-21",
+  "results": [
+    {
+      "report_id": "f41c7ff0-6c68-442d-9166-4a1a5fa11162",
+      "outcome": "in_app_ad",
+      "note": "ほかのアプリの中の広告"
+    },
+    {
+      "report_id": "68960080-c49b-4205-bfc5-640d9c28a68b",
+      "outcome": "in_app_ad",
+      "note": "ほかのアプリの中の広告"
+    },
+    {
+      "report_id": "b0935b82-19e4-4248-b5e5-bb34cfb4064f",
+      "outcome": "in_app_ad",
+      "note": "ほかのアプリの中の広告"
+    },
+    {
+      "report_id": "43ce2d3a-36d3-4d73-9719-0803e6e65c2e",
+      "outcome": "in_app_ad",
+      "note": "ほかのアプリの中の広告"
+    },
+    {
+      "report_id": "859c1626-66c8-4dd7-9d4a-8254d6f3d5e5",
+      "outcome": "in_app_ad",
+      "note": "ほかのアプリの中の広告"
+    },
+    {
+      "report_id": "5040f83b-c67f-4ea7-a16d-67c511964290",
+      "outcome": "in_app_ad",
+      "note": "ほかのアプリの中の広告"
+    },
+    {
+      "report_id": "2bda2bb3-ac0a-4899-8bc6-1fbbaeaa3a30",
+      "outcome": "in_app_ad",
+      "note": "ほかのアプリの中の広告"
+    }
+  ]
+}
