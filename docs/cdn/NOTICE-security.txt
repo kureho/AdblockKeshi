@@ -6,13 +6,13 @@
 # Issues: https://github.com/hagezi/dns-blocklists/issues
 # Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 # Expires: 8 hours
-# Last modified: 19 Dec 2026 22:52 UTC
-# Version: 2026.1219.2252.29
+# Last modified: 26 Dec 2026 22:52 UTC
+# Version: 2026.1226.2252.04
 # Syntax: Domains (without subdomains)
-# Number of entries: 871523
+# Number of entries: 865607
 #
 #
-# Modified on 2026-12-20T04:51:20Z by the AdblockKeshi weekly build (scripts/build_security_rules.py):
+# Modified on 2026-12-27T05:35:13Z by the AdblockKeshi weekly build (scripts/build_security_rules.py):
 # converted to Safari Content Blocker rules (second-ads-sec.json), with popular sites,
 # shared hosting parents and public .jp domains excluded, and limited in count.
 # The modified list is distributed under the same license (GPL-3.0, see LICENSE-security.txt).
