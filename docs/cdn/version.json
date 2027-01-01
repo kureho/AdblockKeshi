@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-01T10:48:52Z",
-  "rule_count": 109862,
-  "size_bytes": 19499901,
-  "blocker_list_sha256": "6ca5ca7f5805d7f7ee6dbb22202f368140767a3b0fe0e02a91df9000fa4ae753",
+  "generated_at": "2027-01-01T11:51:17Z",
+  "rule_count": 84205,
+  "size_bytes": 19499928,
+  "blocker_list_sha256": "ad48f60cbc3e945c4421877e3f6face053d83df9b1d6a527c321f3c7350248d1",
   "filters": [
     {
       "name": "adguard-japanese",
@@ -21,7 +21,7 @@
       "license": "CC-BY-SA-3.0"
     }
   ],
-  "second_ads_sha256": "917b2bd4bc4514c3aa7a3e30ed31645d3b4a64958f67f46df2145fff006881c9",
+  "second_ads_sha256": "d038ad0e43de8302b3a9e2f26866ec2ca2270666034c3ca9f008436edcfb55f4",
   "reported": {
     "rule_count": 10,
     "added_last_month": 0
